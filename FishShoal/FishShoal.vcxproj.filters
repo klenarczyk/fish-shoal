@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{97daea03-0dcf-4c7d-a44f-777662ae2885}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Application">
+      <UniqueIdentifier>{3e8e584c-a41b-4456-975f-7f9006e1e356}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Simulation">
+      <UniqueIdentifier>{79486afb-d491-4b1f-a467-8ecd60b6e389}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Simulation\GPU">
+      <UniqueIdentifier>{84d3def3-c5d0-42b8-a803-e4148c98356f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Simulation\CPU">
+      <UniqueIdentifier>{33c663e6-6e18-4668-a85f-23c389dc2203}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Application\Config">
+      <UniqueIdentifier>{911e7082-6369-4e16-819f-33e3615c1b1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Application\Gui">
+      <UniqueIdentifier>{1b488244-4969-4273-881d-66030e0c764b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Application\Input">
+      <UniqueIdentifier>{9c500bd4-1b01-44c8-843c-2b5bd208e6ca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Core">
+      <UniqueIdentifier>{4776026e-b3fb-4ef9-91ed-43a975288815}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Rendering">
+      <UniqueIdentifier>{60f524ac-881b-4690-901c-9fa42bdbaff2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Rendering\Data">
+      <UniqueIdentifier>{d7902b2e-9838-4534-9359-d2fae140343a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Rendering\Scene">
+      <UniqueIdentifier>{67e23aa6-265d-42af-b928-bdb7b478921f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Simulation\GPU\Common">
+      <UniqueIdentifier>{62b98a05-c8fb-445c-99d6-b1a6c33f683c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets">
+      <UniqueIdentifier>{5f832745-50f9-4e17-9f3f-66d0db12c5f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets\Shaders">
+      <UniqueIdentifier>{81020754-fd8f-4bf5-a8b5-61609ad99a9e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external">
+      <UniqueIdentifier>{7b5ce828-6af1-4af8-bcff-79e6d23cd9e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\ImGui">
+      <UniqueIdentifier>{99d0ab43-683c-4a1c-88b3-b380e6c5b041}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="external\ImGui\src">
+      <UniqueIdentifier>{a8c66280-4b8e-497f-9f47-2e807ea021f6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Application.cpp">
+      <Filter>src\Application</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Gui\GuiOverlay.cpp">
+      <Filter>src\Application\Gui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Application\Input\InputController.cpp">
+      <Filter>src\Application\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Core\HostFishData.h">
+      <Filter>src\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Rendering\Renderer.cpp">
+      <Filter>src\Rendering</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Rendering\Scene\Camera.cpp">
+      <Filter>src\Rendering\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Simulation\Simulation.cpp">
+      <Filter>src\Simulation</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui_draw.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui_impl_glfw.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui_impl_opengl3.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui_tables.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="external\ImGui\src\imgui_widgets.cpp">
+      <Filter>external\ImGui\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Simulation\CPU\BoidsCPU.cpp">
+      <Filter>src\Simulation\CPU</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Simulation\CPU\SpatialGridCPU.cpp">
+      <Filter>src\Simulation\CPU</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Application\Application.h">
+      <Filter>src\Application</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Config\ApplicationConfig.h">
+      <Filter>src\Application\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Gui\GuiOverlay.h">
+      <Filter>src\Application\Gui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Application\Input\InputController.h">
+      <Filter>src\Application\Input</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core\FishSpawner.h">
+      <Filter>src\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core\MouseRay.h">
+      <Filter>src\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core\SimulationParameters.h">
+      <Filter>src\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Rendering\Renderer.h">
+      <Filter>src\Rendering</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Rendering\Data\RenderFish.h">
+      <Filter>src\Rendering\Data</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Rendering\Scene\Camera.h">
+      <Filter>src\Rendering\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\ISimulation.h">
+      <Filter>src\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\Simulation.h">
+      <Filter>src\Simulation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\GPU\BoidsGPU.cuh">
+      <Filter>src\Simulation\GPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\GPU\SpatialGridGPU.cuh">
+      <Filter>src\Simulation\GPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\GPU\Common\RenderInterop.cuh">
+      <Filter>src\Simulation\GPU\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\GPU\Common\DeviceFishData.cuh">
+      <Filter>src\Simulation\GPU\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\GPU\Common\CudaUtils.cuh">
+      <Filter>src\Simulation\GPU\Common</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\CPU\BoidsCPU.h">
+      <Filter>src\Simulation\CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Simulation\CPU\SpatialGridCPU.h">
+      <Filter>src\Simulation\CPU</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Core\SimulationTimings.h">
+      <Filter>src\Core</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="cpp.hint" />
+    <None Include="assets\Shaders\fish.vert">
+      <Filter>assets\Shaders</Filter>
+    </None>
+    <None Include="assets\Shaders\fish.frag">
+      <Filter>assets\Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <CudaCompile Include="src\Simulation\GPU\BoidsGPU.cu">
+      <Filter>src\Simulation\GPU</Filter>
+    </CudaCompile>
+    <CudaCompile Include="src\Simulation\GPU\SpatialGridGPU.cu">
+      <Filter>src\Simulation\GPU</Filter>
+    </CudaCompile>
+    <CudaCompile Include="src\Simulation\GPU\Common\RenderInterop.cu">
+      <Filter>src\Simulation\GPU\Common</Filter>
+    </CudaCompile>
+    <CudaCompile Include="src\Simulation\GPU\Common\DeviceFishData.cu">
+      <Filter>src\Simulation\GPU\Common</Filter>
+    </CudaCompile>
+  </ItemGroup>
+</Project>
